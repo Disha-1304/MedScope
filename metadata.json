@@ -1,0 +1,7 @@
+{
+  "name": "MedScope",
+  "description": "An advanced medical diagnostic dashboard and scan analysis platform for healthcare professionals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
